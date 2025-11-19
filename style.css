@@ -1,0 +1,69 @@
+.static {
+  position: static;
+}
+
+.relative {
+  background-color: #ff88ff;
+  position: relative;
+  left: 20px;
+  top: 50px;
+}
+
+.re{
+  position: relative;
+}
+.absolute{
+  position: absolute;
+  top: 10px;
+  left:50px;
+}
+
+.fixed {
+  position: fixed;
+  top: 0;
+  padding: 5px;
+  background-color: #cae8ca;
+  border: 2px solid #4CAF50;
+}
+
+.sticky{
+  position: sticky;
+  top: 0;
+  padding: 5px;
+  background-color: #cae8ca;
+  border: 2px solid #4CAF50;
+}
+
+.foradetela {
+  position: absolute;
+  left: -160px;
+}
+
+.overlay{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(60,80,200,0.3);
+}
+
+.rela {
+    position: relative;
+    top: 40px;
+}
+
+.ab{
+    position: absolute;
+    top: -3px;
+}
+
+.botao-fixed {
+    position: fixed;
+    bottom: 0px;
+    background-color: #4CAF96;
+}
+
+.sticky-maior{
+    position: sticky;
+    background-color: #4CAF50;
+    top: 0;
+}
